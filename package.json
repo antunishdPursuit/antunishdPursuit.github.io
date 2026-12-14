@@ -1,0 +1,21 @@
+{
+  "name": "course-knowledge-map-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build --base=./ --outDir dist/course-knowledge-map && node scripts/site.mjs",
+    "test": "node --test test/catalog.test.mjs",
+    "browser": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.60.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.2"
+  }
+}

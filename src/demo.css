@@ -1,0 +1,30 @@
+.demo-shell { width:min(var(--home),100% - 2 * var(--gutter));margin:auto;padding:var(--s6) 0;overflow-wrap:anywhere }
+.demo-shell header,.demo-shell nav,.demo-note {display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+.demo-shell header {justify-content:space-between;margin-bottom:var(--s6)}
+.demo-shell nav a {text-decoration:none}
+.demo-lead {display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:var(--s6);margin:var(--s8) 0}
+.demo-lead h1.title {font-size:var(--hero);letter-spacing:-.04em;text-wrap:balance}
+.demo-lead p:not(.eyebrow) {font-size:var(--lead);max-width:48ch;color:var(--ink-2)}
+.demo-lead .eyebrow {color:var(--sel)}
+.demo-shell footer {font-size:var(--small);color:var(--ink-2);margin:var(--s4) 0}
+.demo-note p {flex:1 1 35ch;margin:0;color:var(--ink-2)}
+.demo-note {margin-top:var(--s3)}
+.demo-shell select,.demo-shell summary {max-width:100%;min-height:var(--action);font:inherit}
+.demo-shell .atlas-inspector {scroll-margin-top:var(--s4)}
+.demo-shell .route-controls {flex-wrap:wrap}
+.demo-shell .atlas-inspector>div:first-child {flex-basis:440px}
+.demo-shell .atlas-inspector p {max-width:var(--measure)}
+.demo-shell[data-sample=true] .atlas-field:has(.atlas-edge:hover) .atlas-edge:not(:hover):not([aria-pressed=true]) {opacity:1}
+@media (prefers-reduced-motion:no-preference) {
+  .demo-shell[data-sample=true] .atlas-edge[aria-pressed=true][data-state=Explained] .atlas-stroke {animation:demo-light .65s ease-out}
+  @keyframes demo-light {from {stroke-dasharray:100;stroke-dashoffset:100} to {stroke-dasharray:100;stroke-dashoffset:0}}
+}
+@media(max-width:720px) {
+  .demo-lead {grid-template-columns:1fr;margin:var(--s6) 0}
+  .demo-lead .book-art {display:none}
+  .demo-shell header {margin-bottom:var(--s4)}
+  .demo-shell .brand {font-size:var(--lead)}
+  .demo-shell .route-controls {justify-content:flex-start}
+  .demo-shell .atlas-bar {gap:var(--s1)}
+  .demo-shell .atlas-bar strong {margin:0 0 var(--s1)}
+}
